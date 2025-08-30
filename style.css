@@ -1,0 +1,87 @@
+ *{
+    margin: 0;
+    padding: 0;
+    font-family: sans-selif;
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+    color: green;
+    padding: 20px;
+}
+
+    
+
+
+nav {
+    background-color:skyblue;
+    display: grid;
+    place-items: center;
+} 
+nav ul {
+    list-style-type: none;
+}
+
+nav ul a{
+    display: inline-block;
+    padding: 20px;
+    text-decoration: none;
+    color: #000;
+    transition: 0.25 ease-in;
+    font-size:18px;}
+    
+    
+nav ul a:hover {
+    background-color: skyblue;
+    color: white;   
+} 
+
+.idli{
+    display:flex;
+    height:70;
+     width:5px;    
+    text-align: center;
+    place-items:center;
+}
+P {
+    text-align:center;
+    font-weight:900;
+}
+
+.box1 {
+    
+    border:2px solid black; 
+    background-color: palevioletred ;
+}
+
+.momos {
+    place-items:center;
+    text-align:center;
+    font-weight:600;
+
+   height:50vh;
+    
+}
+.box2 {
+    
+    border:2px solid black;
+    background-color: palevioletred;
+}
+.noodles{
+    place-items:center;
+    text-align:center;
+    font-weight:900;
+
+    
+}
+.box3 {
+    border:2px solid black;
+    background-color: palevioletred;
+}
+img:hover{
+    transform: scale(1.02);
+    box-shadow:0 8px 25px ;
+}
+
+
